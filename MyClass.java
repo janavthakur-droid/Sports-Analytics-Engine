@@ -140,7 +140,7 @@ public class MyClass {
         scanner.close();
     }
 
-    // Fixed line: Added standard bracket notation [] to signify an array sequence
+    
     public static void main(String[] args) {
         MyClass app = new MyClass();
         app.startSession();
