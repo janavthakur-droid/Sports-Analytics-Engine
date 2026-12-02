@@ -12,9 +12,15 @@ class Question {
         this.correctOptionIndex = correctOptionIndex;
     }
 
-    public String getPrompt() { return prompt; }
-    public ArrayList<String> getOptions() { return options; }
-    public int getCorrectOptionIndex() { return correctOptionIndex; }
+    public String getPrompt() { 
+        return prompt; 
+    }
+    public ArrayList<String> getOptions() { 
+        return options; 
+    }
+    public int getCorrectOptionIndex() { 
+        return correctOptionIndex; 
+    }
 
     public boolean isCorrect(int userChoice) {
         return (userChoice - 1) == correctOptionIndex;
@@ -37,10 +43,18 @@ class Player {
         this.totalQuestionsAttempted = 0;
     }
 
-    public void incrementScore() { this.score++; }
-    public void incrementAttempts() { this.totalQuestionsAttempted++; }
-    public String getUsername() { return username; }
-    public int getScore() { return score; }
+    public void incrementScore() { 
+        this.score++;
+    }
+    public void incrementAttempts() { 
+        this.totalQuestionsAttempted++;
+    }
+    public String getUsername() {
+        return username; 
+    }
+    public int getScore() { 
+        return score; 
+    }
 
     public double calculateAccuracy() {
         if (totalQuestionsAttempted == 0) return 0.0;
